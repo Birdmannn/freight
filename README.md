@@ -22,6 +22,8 @@ Freight is a decentralized protocol for locking funds with programmable release 
 - **Transparent Monitoring**: Creators and participants can monitor progress; no post-creation alterations
 - **Voting Mechanisms**: Community voting to trigger specific contract functions with proposal details
 
+> **Participants can stream targeted deliverables, and let freight operate their accounts on their behalf.**
+
 ## Task Types
 
 ### Phase 1: Web3 Social Verification
